@@ -1,0 +1,200 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+}
+
+.container {
+    max-width: 1024px;
+    margin: 0 auto;
+    width: 95%;
+}
+
+
+header {
+    background-color: #3e5fce;
+    color: white;
+    padding: 20px 0;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav ul {
+    display: flex;
+    list-style: none;
+}
+
+header nav li {
+    margin-left: 15px;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+}
+
+
+#sobre-a-loja {
+    padding: 40px 0;
+}
+
+
+#sobre-a-loja .container {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+#sobre-a-loja img {
+    width: 45%;
+}
+
+#sobre-a-loja h2 {
+    color: #3e5fce;
+    border-bottom: 2px solid #3e5fce;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+/* Seção de Produtos */
+#produtos {
+    padding-top: 20px;
+}
+
+#produtos h2 {
+    color: #3e5fce;
+    border-bottom: 2px solid #3e5fce;
+    display: inline-block;
+    margin-bottom: 25px;
+}
+
+.lista-produtos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 20px;
+}
+
+.produto-item {
+    text-align: left;
+}
+
+.produto-item img {
+    width: 100%;
+    background-color: #f0f0f0;
+}
+
+.produto-item h3 {
+    font-size: 16px;
+
+
+    margin: 10px 0;
+}
+
+
+.produto-item p {
+    font-size: 12px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+
+
+.btn-carrinho {
+    width: 100%;
+    background-color: #3e5fce;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-carrinho:hover {
+    background-color: #2b449b;
+}
+
+
+@media screen and (min-width: 641px) and (max-width: 1023px) {
+    .container {
+        width: 90%;
+    }
+
+ 
+    .lista-produtos {
+        grid-template-columns: repeat(2, 1fr);
+
+
+        gap: 25px;
+    }
+
+    
+
+
+
+    #sobre-a-loja img {
+        width: 50%;
+    }
+}
+
+
+@media screen and (max-width: 640px) {
+    .container {
+        width: 92%;
+    }
+
+   
+    header .container {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    header nav li {
+        margin: 0 10px;
+    }
+
+  
+    #sobre-a-loja .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #sobre-a-loja img {
+        width: 100%; 
+        margin-bottom: 20px;
+    }
+
+    #sobre-a-loja div {
+        text-align: center;
+    }
+
+    .lista-produtos {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .produto-item h3 {
+        font-size: 18px; 
+    }
+}
+
+
+@media screen and (min-width: 1024px) {
+    .container {
+        max-width: 1024px;
+    }
+
+    .lista-produtos {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
